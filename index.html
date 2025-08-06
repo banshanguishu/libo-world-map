@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiboWorldMap Demo</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+        background-color: #0f0f0f;
+        color: #fff;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .controls {
+        margin-bottom: 20px;
+      }
+      .controls button {
+        margin-right: 10px;
+        padding: 10px 20px;
+        background-color: #333;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .controls button:hover {
+        background-color: #555;
+      }
+      #map-container {
+        border: 1px solid #333;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .info {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #1a1a1a;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>LiboWorldMap - 轻量级世界地图组件</h1>
+      <p style="color: #888; margin-bottom: 20px;">npm install libo-world-map 后即可使用</p>
+      <div class="controls">
+        <button id="toggle-projection">切换投影模式 (平面/球体)</button>
+        <button id="add-points">添加标记点</button>
+        <button id="clear-points">清除标记点</button>
+      </div>
+      <div id="map-container"></div>
+      <div class="info">
+        <h3>交互事件:</h3>
+        <div id="event-info">点击国家或标记点查看事件响应...</div>
+      </div>
+    </div>
+    <script type="module" src="/src/demo.ts"></script>
+  </body>
+</html>
